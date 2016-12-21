@@ -2,6 +2,6 @@
 
 | Title  | URL  | Notes  |
 |---|---|---|---|---|
-| Shepherd High School  |   |   |   | 
+| Shepherd High School  |  https://www.facebook.com/shepherdmihs/ |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
