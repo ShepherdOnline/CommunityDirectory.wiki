@@ -1,7 +1,5 @@
 # Facebook Users
 
-# Facebook Users
-
 | Name	| URL	| Title |Business |
 |----------|:-------------:|------:|------:|
 | Jay Gross |	https://www.facebook.com/jgross811?hc_ref=NEWSFEED |	Teacher	Shepherd | High School |												
